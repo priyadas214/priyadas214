@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi there 👋, I'm Priya
 
-<!--
-**priyadas214/priyadas214** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 B.Tech CSE Student | Aspiring Software Engineer
 
-Here are some ideas to get you started:
+- 🌱 Currently learning HTML, CSS and Python
+- 💻 Interested in AI, Data Science, and Cloud Technologies
+- 🚀 Working on personal projects to strengthen my programming skills
+- 📚 Always eager to learn new technologies and solve real-world problems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+- C
+- Java
+- SQL
+- Python
+- HTML
+- Git & GitHub
+
+## 📫 Connect With Me
+ LinkedIn: https://www.linkedin.com/in/priya-das-abb4853a5
+
+  ⭐ Thanks for visiting my profile!
